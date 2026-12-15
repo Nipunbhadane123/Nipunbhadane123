@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 110" width="880" height="110">
+  <defs>
+    <linearGradient id="wf-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <path d="M 0 40 C 210 74, 390 12, 580 48 C 740 76, 820 26, 880 46 L 880 110 L 0 110 Z" fill="url(#wf-grad)" opacity="0.45"><animate attributeName="d" values="M 0 40 C 210 74, 390 12, 580 48 C 740 76, 820 26, 880 46 L 880 110 L 0 110 Z; M 0 54 C 190 18, 370 76, 560 36 C 720 12, 810 66, 880 34 L 880 110 L 0 110 Z; M 0 40 C 210 74, 390 12, 580 48 C 740 76, 820 26, 880 46 L 880 110 L 0 110 Z" dur="9s" repeatCount="indefinite"/></path>
+  <path d="M 0 56 C 180 14, 340 86, 520 42 C 680 10, 780 72, 880 44 L 880 110 L 0 110 Z" fill="url(#wf-grad)"><animate attributeName="d" values="M 0 56 C 180 14, 340 86, 520 42 C 680 10, 780 72, 880 44 L 880 110 L 0 110 Z; M 0 42 C 200 84, 360 12, 540 54 C 700 86, 800 22, 880 56 L 880 110 L 0 110 Z; M 0 56 C 180 14, 340 86, 520 42 C 680 10, 780 72, 880 44 L 880 110 L 0 110 Z" dur="7s" repeatCount="indefinite"/></path>
+</svg>

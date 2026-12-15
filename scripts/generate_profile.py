@@ -170,6 +170,63 @@ def sanitize_svg_text(text: str) -> str:
     return html.escape(safe, quote=False)
 
 
+def render_waving_header(display_name: str, out_path: Path) -> None:
+    w, h = 880, 210
+    wave1_a = "M 0 148 C 180 198, 340 108, 520 156 C 680 198, 780 128, 880 156 L 880 0 L 0 0 Z"
+    wave1_b = "M 0 160 C 200 112, 360 198, 540 144 C 700 104, 800 184, 880 144 L 880 0 L 0 0 Z"
+    wave2_a = "M 0 168 C 210 128, 390 202, 580 162 C 740 132, 820 188, 880 164 L 880 0 L 0 0 Z"
+    wave2_b = "M 0 154 C 190 194, 370 126, 560 170 C 720 202, 810 140, 880 172 L 880 0 L 0 0 Z"
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">',
+        "  <defs>",
+        '    <linearGradient id="wh-grad" x1="0%" y1="0%" x2="100%" y2="0%">',
+        '      <stop offset="0%" stop-color="#0f172a"/>',
+        '      <stop offset="50%" stop-color="#6366f1"/>',
+        '      <stop offset="100%" stop-color="#22d3ee"/>',
+        "    </linearGradient>",
+        '    <linearGradient id="wh-grad2" x1="0%" y1="0%" x2="100%" y2="0%">',
+        '      <stop offset="0%" stop-color="#1e1b4b"/>',
+        '      <stop offset="50%" stop-color="#7c3aed"/>',
+        '      <stop offset="100%" stop-color="#06b6d4"/>',
+        "    </linearGradient>",
+        "  </defs>",
+        f'  <path d="{wave2_a}" fill="url(#wh-grad2)" opacity="0.45">'
+        f'<animate attributeName="d" values="{wave2_a}; {wave2_b}; {wave2_a}" dur="9s" repeatCount="indefinite"/></path>',
+        f'  <path d="{wave1_a}" fill="url(#wh-grad)">'
+        f'<animate attributeName="d" values="{wave1_a}; {wave1_b}; {wave1_a}" dur="7s" repeatCount="indefinite"/></path>',
+        f'  <text x="{w // 2}" y="86" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#ffffff" letter-spacing="1">{sanitize_svg_text(display_name)}</text>',
+        f'  <text x="{w // 2}" y="122" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" font-weight="600" fill="#e0e7ff">AI/ML Engineer | Full-Stack Developer | HealthTech + FinTech</text>',
+        "</svg>",
+    ]
+    out_path.write_text("\n".join(lines), encoding="utf-8")
+
+
+def render_waving_footer(out_path: Path) -> None:
+    w, h = 880, 110
+    wave1_a = "M 0 56 C 180 14, 340 86, 520 42 C 680 10, 780 72, 880 44 L 880 110 L 0 110 Z"
+    wave1_b = "M 0 42 C 200 84, 360 12, 540 54 C 700 86, 800 22, 880 56 L 880 110 L 0 110 Z"
+    wave2_a = "M 0 40 C 210 74, 390 12, 580 48 C 740 76, 820 26, 880 46 L 880 110 L 0 110 Z"
+    wave2_b = "M 0 54 C 190 18, 370 76, 560 36 C 720 12, 810 66, 880 34 L 880 110 L 0 110 Z"
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">',
+        "  <defs>",
+        '    <linearGradient id="wf-grad" x1="0%" y1="0%" x2="100%" y2="0%">',
+        '      <stop offset="0%" stop-color="#22d3ee"/>',
+        '      <stop offset="50%" stop-color="#6366f1"/>',
+        '      <stop offset="100%" stop-color="#0f172a"/>',
+        "    </linearGradient>",
+        "  </defs>",
+        f'  <path d="{wave2_a}" fill="url(#wf-grad)" opacity="0.45">'
+        f'<animate attributeName="d" values="{wave2_a}; {wave2_b}; {wave2_a}" dur="9s" repeatCount="indefinite"/></path>',
+        f'  <path d="{wave1_a}" fill="url(#wf-grad)">'
+        f'<animate attributeName="d" values="{wave1_a}; {wave1_b}; {wave1_a}" dur="7s" repeatCount="indefinite"/></path>',
+        "</svg>",
+    ]
+    out_path.write_text("\n".join(lines), encoding="utf-8")
+
+
 def render_hero_banner(display_name: str, out_path: Path) -> None:
     w, h = 880, 220
     lines = [
@@ -683,6 +740,8 @@ def main() -> None:
     except urllib.error.URLError:
         summary = {"public_repos": 26, "non_fork_repos": 22, "followers": 7, "total_stars": 7, "top_languages": ["Python", "TypeScript", "JavaScript"]}
 
+    render_waving_header(args.name, assets_dir / "waving-header.svg")
+    render_waving_footer(assets_dir / "waving-footer.svg")
     render_hero_banner(args.name, assets_dir / "hero-banner.svg")
     render_wave_telemetry(contrib, assets_dir / "wave-telemetry.svg")
     render_terminal_info(args.username, args.name, summary, contrib, assets_dir / "terminal-info.svg")

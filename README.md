@@ -1,6 +1,6 @@
 <!-- ================= WAVING HEADER BANNER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6366F1,100:22D3EE&height=210&section=header&text=Nipun%20Bhadane&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20HealthTech%20%26%20FinTech&descAlignY=60&descSize=17&descColor=E0E7FF" width="100%" alt="Nipun Bhadane Header"/>
+  <img src="./assets/waving-header.svg" width="100%" alt="Nipun Bhadane Header"/>
 </p>
 
 <!-- ================= TYPING ANIMATION ================= -->
@@ -133,9 +133,8 @@
 </p>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nipunbhadane123&theme=tokyonight" width="32%" alt="GitHub Summary Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nipunbhadane123&theme=tokyonight" width="32%" alt="Repos Per Language"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nipunbhadane123&theme=tokyonight" width="32%" alt="Most Commit Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nipunbhadane123&theme=tokyonight" width="49%" alt="GitHub Summary Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nipunbhadane123&theme=tokyonight" width="49%" alt="Repos Per Language"/>
 </div>
 
 <br/>
@@ -193,5 +192,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:6366F1,100:0F172A&height=120&section=footer&animation=twinkling" width="100%" alt="Footer Wave"/>
+  <img src="./assets/waving-footer.svg" width="100%" alt="Footer Wave"/>
 </p>
