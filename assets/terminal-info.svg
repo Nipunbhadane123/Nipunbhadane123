@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="475" viewBox="0 0 500 475" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
+<style>.ln{opacity:0;transform:translateX(-8px);animation:in .45s ease-out forwards}@keyframes in{to{opacity:1;transform:none}}</style>
+<rect x="0.5" y="0.5" width="499" height="474" rx="12" fill="#0d1117" stroke="#30363d"/>
+<circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="42" cy="21" r="6" fill="#febc2e"/><circle cx="62" cy="21" r="6" fill="#28c840"/>
+<text x="250" y="25" text-anchor="middle" fill="#8b949e" font-size="12">nipunbhadane123@github ~ whoami</text>
+<line x1="1" y1="40" x2="499" y2="40" stroke="#30363d"/>
+<g class="ln" style="animation-delay:0.12s"><text x="22" y="70" fill="#22d3ee" font-weight="bold">nipunbhadane123@github</text><text x="22" y="85" fill="#30363d">----------------------</text></g>
+<g class="ln" style="animation-delay:0.36s"><text x="22" y="113.7"><tspan fill="#39d353" font-weight="bold">Name</tspan><tspan fill="#8b949e">: </tspan><tspan x="116" fill="#c9d1d9">Nipun Bhadane</tspan></text></g>
+<g class="ln" style="animation-delay:0.48s"><text x="22" y="139.7"><tspan fill="#39d353" font-weight="bold">Role</tspan><tspan fill="#8b949e">: </tspan><tspan x="116" fill="#c9d1d9">AI/ML Engineer + Full-Stack Developer</tspan></text></g>
+<g class="ln" style="animation-delay:0.60s"><text x="22" y="165.7"><tspan fill="#39d353" font-weight="bold">Focus</tspan><tspan fill="#8b949e">: </tspan><tspan x="116" fill="#c9d1d9">HealthTech AI | FinTech | ML Security</tspan></text></g>
+<g class="ln" style="animation-delay:0.84s"><text x="22" y="203.39999999999998"><tspan fill="#39d353" font-weight="bold">Featured</tspan><tspan fill="#8b949e">: </tspan><tspan x="116" fill="#c9d1d9">HealthGuard for Rural India (Telemedicine)</tspan></text></g>
+<g class="ln" style="animation-delay:0.96s"><text x="116" y="229.39999999999998" fill="#8b949e">ZenoTrade (Real-Time Stock Trading App)</text></g>
+<g class="ln" style="animation-delay:1.08s"><text x="116" y="255.39999999999998" fill="#8b949e">Cardiovascular Prediction + NetworkSecurity</text></g>
+<g class="ln" style="animation-delay:1.32s"><text x="22" y="293.09999999999997"><tspan fill="#39d353" font-weight="bold">Stack</tspan><tspan fill="#8b949e">: </tspan><tspan x="116" fill="#c9d1d9">Python | TypeScript | JavaScript | SQL</tspan></text></g>
+<g class="ln" style="animation-delay:1.44s"><text x="22" y="319.09999999999997"><tspan fill="#39d353" font-weight="bold">ML/Web</tspan><tspan fill="#8b949e">: </tspan><tspan x="116" fill="#c9d1d9">PyTorch | Scikit-Learn | React | FastAPI</tspan></text></g>
+<g class="ln" style="animation-delay:1.56s"><text x="22" y="345.09999999999997"><tspan fill="#39d353" font-weight="bold">Awards</tspan><tspan fill="#8b949e">: </tspan><tspan x="116" fill="#c9d1d9">BRAHMAX 1.0 2025 | AICTE Intern</tspan></text></g>
+<g class="ln" style="animation-delay:1.80s"><text x="22" y="382.79999999999995"><tspan fill="#39d353" font-weight="bold">Stats</tspan><tspan fill="#8b949e">: </tspan><tspan x="116" fill="#c9d1d9">26 Repos | 7 Stars | 73 Yearly Commits</tspan></text></g>
+<g class="ln" style="animation-delay:1.92s"><text x="22" y="408.79999999999995"><tspan fill="#39d353" font-weight="bold">Email</tspan><tspan fill="#8b949e">: </tspan><tspan x="116" fill="#c9d1d9">nipunbhadane3@gmail.com</tspan></text></g>
+<g class="ln" style="animation-delay:2.12s"><rect x="138" y="440.79999999999995" width="28" height="14" rx="2" fill="#ff7b72"/><rect x="166" y="440.79999999999995" width="28" height="14" rx="2" fill="#ffa657"/><rect x="194" y="440.79999999999995" width="28" height="14" rx="2" fill="#d29922"/><rect x="222" y="440.79999999999995" width="28" height="14" rx="2" fill="#39d353"/><rect x="250" y="440.79999999999995" width="28" height="14" rx="2" fill="#22d3ee"/><rect x="278" y="440.79999999999995" width="28" height="14" rx="2" fill="#6366f1"/><rect x="306" y="440.79999999999995" width="28" height="14" rx="2" fill="#f778ba"/><rect x="334" y="440.79999999999995" width="28" height="14" rx="2" fill="#c9d1d9"/></g></svg>

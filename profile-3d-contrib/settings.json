@@ -1,0 +1,16 @@
+{
+  "type": "rainbow",
+  "backgroundColor": "#0d1117",
+  "foregroundColor": "#f0f6fc",
+  "strongColor": "#22d3ee",
+  "weakColor": "#8b949e",
+  "radarColor": "#6366f1",
+  "growingAnimation": true,
+  "contribColors": [
+    "#161b22",
+    "#1e1b4b",
+    "#4338ca",
+    "#6366f1",
+    "#22d3ee"
+  ]
+}

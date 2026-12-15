@@ -1,0 +1,36 @@
+name: Update Profile SVGs & Telemetry
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_profile.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate live SVGs and telemetry
+        run: python scripts/generate_profile.py --username Nipunbhadane123 --name "Nipun Bhadane"
+
+      - name: Commit updated profile assets
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: refresh profile SVGs and contributions [skip ci]"
+          file_pattern: "assets/*.svg data/contributions.json"
