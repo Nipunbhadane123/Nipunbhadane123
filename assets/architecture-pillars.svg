@@ -1,14 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440" width="440" height="440">
   <defs>
-    <linearGradient id="arch-bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#160829"/><stop offset="50%" stop-color="#070b18"/><stop offset="100%" stop-color="#030712"/></linearGradient>
-    <linearGradient id="arch-border" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff007f"/><stop offset="50%" stop-color="#6366f1"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
-    <linearGradient id="pillar-grad-0" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#00ff88"/></linearGradient>
-    <linearGradient id="pillar-grad-1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ff007f"/><stop offset="100%" stop-color="#6366f1"/></linearGradient>
-    <linearGradient id="pillar-grad-2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ffb800"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="arch-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#160829"/>
+      <stop offset="50%" stop-color="#070b18"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+    <linearGradient id="arch-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff007f"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="pillar-grad-0" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#00ff88"/>
+    </linearGradient>
+    <linearGradient id="pillar-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff007f"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="pillar-grad-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffb800"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
   </defs>
   <rect x="2" y="2" width="436" height="436" rx="14" fill="url(#arch-bg)" stroke="url(#arch-border)" stroke-width="1.5"/>
-  <g transform="translate(20, 26)"><text x="0" y="0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" fill="#f0f6fc" letter-spacing="1">// ARCHITECTURE PILLARS</text><text x="400" y="0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="600" fill="#22d3ee" text-anchor="end">SYS://STACK</text></g>
+  <g transform="translate(20, 26)">
+    <text x="0" y="0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" fill="#f0f6fc" letter-spacing="1">// ARCHITECTURE PILLARS</text>
+    <text x="400" y="0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="600" fill="#22d3ee" text-anchor="end">SYS://STACK</text>
+  </g>
   <line x1="20" y1="36" x2="420" y2="36" stroke="#1f293d" stroke-width="1"/>
   <g transform="translate(20, 56)">
     <g><rect x="0" y="0" width="400" height="100" rx="10" fill="#0d1424" stroke="#1f293d" stroke-width="1"/><rect x="0" y="0" width="5" height="100" rx="2" fill="url(#pillar-grad-0)"/><g transform="translate(22, 18)"><circle cx="10" cy="10" r="4" fill="#22d3ee"/><circle cx="2" cy="4" r="2.5" fill="#00ff88"/><circle cx="18" cy="4" r="2.5" fill="#00ff88"/><circle cx="10" cy="18" r="2.5" fill="#00ff88"/><line x1="10" y1="10" x2="2" y2="4" stroke="#22d3ee" stroke-width="1.2"/><line x1="10" y1="10" x2="18" y2="4" stroke="#22d3ee" stroke-width="1.2"/><line x1="10" y1="10" x2="10" y2="18" stroke="#22d3ee" stroke-width="1.2"/></g><text x="50" y="32" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="bold" fill="#f0f6fc">AI + HEALTHTECH SYSTEMS</text><text x="20" y="60" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="bold" fill="#8b949e">HealthGuard | Telemedicine | Medical Chatbots</text><rect x="20" y="78" width="360" height="3" rx="1.5" fill="url(#pillar-grad-0)" opacity="0.65"/></g>
