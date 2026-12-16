@@ -111,11 +111,11 @@
 
 | Project | Domain & Stack | Links |
 | :--- | :--- | :--- |
-| **HealthGuard for Rural India** | Telemedicine connecting rural patients, doctors, ASHA workers & pharmacies (`Web · AI`) | [Repo](https://github.com/Nipunbhadane123/Healthgaurd_For_Rural_India) · [Live](https://ai-base-healthcare-architecture-for-india.onrender.com/) |
-| **ZenoTrade** | Full-stack stock trading, order management & real-time portfolio dashboard (`JavaScript`) | [Repo](https://github.com/Nipunbhadane123/ZenoTrade---Stock-Trading-Platform) · [Live](https://zenotrade-frontend.onrender.com/) |
-| **Telemedicine Nabha** | Regional rural telemedicine care suite by Getch (`Python`) | [Repo](https://github.com/Nipunbhadane123/Telemedicine_application_for_nabha_HealthGuard_by_Getch-) |
+| **HealthGuard for Rural India** | Telemedicine connecting rural patients, doctors, ASHA workers & pharmacies (`Flask · LangGraph`) | [Repo](https://github.com/Nipunbhadane123/Healthgaurd_For_Rural_India) · [Live](https://healthguard-rural-india.vercel.app/) |
+| **ZenoTrade** | Full-stack stock trading, order management & real-time portfolio dashboard (`React · Express`) | [Repo](https://github.com/Nipunbhadane123/ZenoTrade---Stock-Trading-Platform) · [Live](https://zenotrade-app.vercel.app/) |
+| **NetworkSecurity** | End-to-end machine learning pipeline for threat & phishing detection (`FastAPI · RandomForest`) | [Repo](https://github.com/Nipunbhadane123/NetworkSecurity) · [Live](https://network-security-ml.vercel.app/) |
+| **Student Performance AI** | End-to-end ETL & 7-model GridSearchCV prediction platform (`Flask · Scikit-Learn`) | [Repo](https://github.com/Nipunbhadane123/ML_project) · [Live](https://student-performance-ml-iota.vercel.app/) |
 | **Cardiovascular Prediction** | Predictive ML model for cardiovascular complication risk (`Python · ML`) | [Repo](https://github.com/Nipunbhadane123/Cardovacular-Complication-prediction) |
-| **NetworkSecurity** | End-to-end machine learning pipeline for threat & phishing detection (`Python · MLOps`) | [Repo](https://github.com/Nipunbhadane123/NetworkSecurity) |
 | **Rural Healthcare Chatbot** | Conversational AI assistant for rural medical guidance (`TypeScript · AI`) | [Repo](https://github.com/Nipunbhadane123/rural-health-care-chatbot) |
 | **Personalized Fitness Coach** | Virtual AI fitness assistant built during BRAHMAX 1.0 2025 (`TypeScript`) | [Repo](https://github.com/Nipunbhadane123/Personalize-Fitness-Coach-Virtual-Assistance) |
 
@@ -179,11 +179,17 @@
   <a href="https://github.com/Nipunbhadane123">
     <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub"/>
   </a>
-  <a href="https://ai-base-healthcare-architecture-for-india.onrender.com/">
-    <img src="https://img.shields.io/badge/HealthGuard_Live-00FF88?style=for-the-badge&logo=render&logoColor=0F172A" alt="HealthGuard Live Demo"/>
+  <a href="https://healthguard-rural-india.vercel.app/">
+    <img src="https://img.shields.io/badge/HealthGuard_Live-00FF88?style=for-the-badge&logo=vercel&logoColor=0F172A" alt="HealthGuard Live Demo"/>
   </a>
-  <a href="https://zenotrade-frontend.onrender.com/">
-    <img src="https://img.shields.io/badge/ZenoTrade_Live-6366F1?style=for-the-badge&logo=render&logoColor=white" alt="ZenoTrade Live Demo"/>
+  <a href="https://zenotrade-app.vercel.app/">
+    <img src="https://img.shields.io/badge/ZenoTrade_Live-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="ZenoTrade Live Demo"/>
+  </a>
+  <a href="https://network-security-ml.vercel.app/">
+    <img src="https://img.shields.io/badge/NetworkSecurity_Live-FF007F?style=for-the-badge&logo=vercel&logoColor=white" alt="NetworkSecurity Live Demo"/>
+  </a>
+  <a href="https://student-performance-ml-iota.vercel.app/">
+    <img src="https://img.shields.io/badge/StudentPerf_Live-22D3EE?style=for-the-badge&logo=vercel&logoColor=0F172A" alt="Student Performance Live Demo"/>
   </a>
 </p>
 
