@@ -1,14 +1,14 @@
 {
   "username": "Nipunbhadane123",
-  "fetched_at": "2026-12-26T12:39:28+00:00",
-  "total": 98,
-  "active_days": 38,
+  "fetched_at": "2026-12-27T12:51:28+00:00",
+  "total": 100,
+  "active_days": 39,
   "best_day": {
     "date": "2026-01-16",
     "count": 10
   },
-  "current_streak": 12,
-  "longest_streak": 12,
+  "current_streak": 13,
+  "longest_streak": 13,
   "monthly": {
     "2025-12": 0,
     "2026-01": 10,
@@ -22,44 +22,9 @@
     "2026-09": 14,
     "2026-10": 6,
     "2026-11": 0,
-    "2026-12": 29
+    "2026-12": 31
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1877,6 +1842,11 @@
     },
     {
       "date": "2026-12-26",
+      "count": 2,
+      "level": 2
+    },
+    {
+      "date": "2026-12-27",
       "count": 0,
       "level": 0
     }
