@@ -1,14 +1,14 @@
 {
   "username": "Nipunbhadane123",
-  "fetched_at": "2026-12-31T14:04:07+00:00",
-  "total": 108,
-  "active_days": 43,
+  "fetched_at": "2027-01-01T14:42:46+00:00",
+  "total": 110,
+  "active_days": 44,
   "best_day": {
     "date": "2026-01-16",
     "count": 10
   },
-  "current_streak": 17,
-  "longest_streak": 17,
+  "current_streak": 18,
+  "longest_streak": 18,
   "monthly": {
     "2025-12": 0,
     "2026-01": 10,
@@ -22,7 +22,8 @@
     "2026-09": 14,
     "2026-10": 6,
     "2026-11": 0,
-    "2026-12": 39
+    "2026-12": 41,
+    "2027-01": 0
   },
   "days": [
     {
@@ -1867,6 +1868,11 @@
     },
     {
       "date": "2026-12-31",
+      "count": 2,
+      "level": 2
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "level": 0
     }
